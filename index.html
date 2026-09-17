@@ -23,7 +23,7 @@
 </head>
 <body>
     <h1>Sylly - Privacy Policy</h1>
-    <p class="updated">Last updated: September 6, 2026</p>
+    <p class="updated">Last updated: September 17, 2026</p>
 
     <p>Sylly ("the App") is an iOS app that helps students scan college syllabi, extract assignment due dates, and add them to their calendar. Your privacy matters to us. This policy explains what data the App accesses and how it is used.</p>
 
@@ -40,8 +40,10 @@
 
     <h2>2. Data Sent to Third Parties</h2>
     <p>When you scan a syllabus, the extracted text is sent to the <strong>Anthropic Claude API</strong> for processing. This is used to identify course names, assignment titles, due dates, and course details such as the late work policy, office hours, and grading breakdown. No images are sent — only the extracted text.</p>
+    <p>The text reaches Anthropic by way of a server we operate on <strong>Cloudflare Workers</strong>. That server passes the text to Anthropic and returns the result to the App. It does not store your syllabus text.</p>
+    <p>Each scan also sends a device identifier provided by Apple (the "vendor identifier"), which lets our server limit how many scans a single device can make in a minute. It is not linked to you and is not kept beyond the minute used to count recent scans. It resets if you delete the App.</p>
     <p>Because the whole syllabus text is sent, it may include information about your instructor, such as their name, email address, or office location. Sylly does not ask for this or single it out — it is simply part of the document you chose to scan.</p>
-    <p>Anthropic's privacy policy can be found at <a href="https://www.anthropic.com/privacy">anthropic.com/privacy</a>.</p>
+    <p>Anthropic's privacy policy can be found at <a href="https://www.anthropic.com/privacy">anthropic.com/privacy</a>. Cloudflare's can be found at <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a>.</p>
 
     <h2>3. Data Stored on Your Device</h2>
     <p>All course and assignment data is stored locally on your device using Apple's SwiftData framework. This data never leaves your device unless you choose to export assignments to your calendar.</p>
